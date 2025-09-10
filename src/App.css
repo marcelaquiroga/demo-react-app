@@ -40,3 +40,20 @@
 .read-the-docs {
   color: #888;
 }
+
+.App {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f5f7fa;
+  color: #333;
+}
+
+.App h1 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 32px;
+  color: #007acc;
+}
+
